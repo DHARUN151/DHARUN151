@@ -1,135 +1,79 @@
- <!-- Banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Dharun%20Kumar%20S&fontSize=48&fontColor=ffffff&desc=Software%20Developer%20%7C%20ECE%20Engineer%20%7C%20IoT%20Enthusiast&descSize=16&animation=fadeIn" width="100%" />
-</p>
+## Delivery pipeline
 
-<h3 align="center">Building. Learning. Innovating.</h3>
+\<p align="center">   \<a href="[https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=dharun151](https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme\&utm_medium=readme\&utm_campaign=header_image\&utm_content=dharun151)">     \<img src="[https://www.gitskins.com/api/section/hero?username=dharun151&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4](https://www.gitskins.com/api/section/hero?username=dharun151\&theme=github-dark\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4)" alt="Dharun Kumar S - Developer Profile" />   \</a> \</p>
 
-<p align="center">
-  <a href="https://github.com/DHARUN151">
-    <img src="https://komarev.com/ghpvc/?username=DHARUN151&style=flat-square&color=blue" />
-  </a>
-  <img src="https://img.shields.io/github/followers/DHARUN151?style=flat-square&color=blue" />
-  <img src="https://img.shields.io/github/stars/DHARUN151?style=flat-square&color=yellow" />
-</p>
+**DHARUN KUMAR S** · Java Full Stack Developer | ECE Engineer
 
----
+## Operating principles
 
-## 👨‍💻 About Me
+```text
+ROLE          = Java Full Stack Developer
+EDUCATION     = Electronics & Communication Engineering
+LOCATION      = Karur, Tamil Nadu, India
+BATCH         = 2027
+FOCUS         = Java | Spring Boot | MERN | IoT
+INTERESTS     = Embedded Systems | RF Engineering
+MINDSET       = Build. Learn. Improve.
+```
 
-I'm a final-year Electronics and Communication Engineering student passionate about software development, embedded systems, and emerging technologies.
+Building practical applications, exploring emerging technologies, and continuously improving through hands-on development.
 
-- 🎓 ECE Undergraduate | 2027 Batch
-- 💻 Interested in Java Full Stack Development
-- 🌐 Working with Spring Boot, React and MERN Stack
-- 🔌 Exploring IoT, Embedded Systems and Wireless Communication
-- 📡 Interested in RF Engineering and Antenna Design
-- 🚀 Focused on building practical, real-world solutions
+## Uptime in motion
 
----
+\<p align="center">   \<img src="[https://www.gitskins.com/api/section/heatmap?username=dharun151&theme=github-dark](https://www.gitskins.com/api/section/heatmap?username=dharun151\&theme=github-dark)" alt="Dharun's GitHub contribution activity" /> \</p>
 
-## ⚡ Technical Arsenal
+## Service signals
 
-**Languages**
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stats?username=dharun151&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4](https://www.gitskins.com/api/section/stats?username=dharun151\&theme=github-dark\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4)" alt="GitHub statistics" />
+\</p>
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,js" />
-</p>
+\<p align="center">
+&#x20; \<code>GitHub Contributions\</code> · \<code>Consistency\</code> · \<code>Open Source\</code>
+\</p>
 
-**Development & Frameworks**
+## Infrastructure shipped
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,html,css" />
-</p>
+- [**Java_Learning**](https://github.com/DHARUN151/Java_Learning) — Java programming practice, concepts, and hands-on learning · ⭐ 6
+- [**Student-Result-Management-Task**](https://github.com/DHARUN151/Student-Result-Management-Task) — Student result management system developed using Java · ⭐ 4
+- [**azure-qwen-chat**](https://github.com/DHARUN151/azure-qwen-chat) — Full-stack ChatGPT-style interface for hosting and interacting with Qwen2.5-Coder-3B locally or through an Azure VM · ⭐ 4
+- [**todoapp**](https://github.com/DHARUN151/todoapp) — Task management application · ⭐ 4
+- [**Student-Result-Management**](https://github.com/DHARUN151/Student-Result-Management) — Full-stack student result management application with two-factor authentication · ⭐ 3
+- [**Landing-Page**](https://github.com/DHARUN151/Landing-Page) — Responsive landing page developed for frontend practice · ⭐ 3
 
-**Database & Tools**
+## Platform toolkit
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,git,github,postman,vscode,idea" />
-</p>
+\<p>\<code>dharun151\@github:\~$ toolbox --list\</code>\</p>
 
-**Hardware & Engineering**
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/stack?username=dharun151&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4](https://www.gitskins.com/api/section/stack?username=dharun151\&theme=github-dark\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4)" alt="Developer technology stack" />
+\</p>
 
-<p>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-<img src="https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white" />
-<img src="https://img.shields.io/badge/Embedded%20Systems-263238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CST%20Studio-00599C?style=for-the-badge" />
-</p>
+**Core technologies**
 
----
+```text
+LANGUAGES     : Java, C, Python, JavaScript, Embedded C
+BACKEND       : Spring Boot, Node.js, Express.js
+FRONTEND      : React.js, HTML, CSS
+DATABASES     : MySQL, PostgreSQL, MongoDB
+TOOLS         : Git, GitHub, Postman, IntelliJ IDEA
+HARDWARE      : Arduino, ESP32, ESP8266
+ENGINEERING   : CST Studio, IoT, Embedded Systems
+CLOUD         : Microsoft Azure
+```
 
-## 🚀 Featured Projects
+## Keep it moving
 
-### 💧 Smart Water Quality Monitoring for Agriculture
-IoT-based water quality monitoring system to measure water parameters and support agricultural water management.
+\<p align="center">
+&#x20; \<img src="[https://www.gitskins.com/api/section/social?username=dharun151&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4](https://www.gitskins.com/api/section/social?username=dharun151\&theme=github-dark\&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83487143%3Fu%3Dc13b3c6709b8cd3a9b2e9e29c0fa1336fc4e6093%26v%3D4)" alt="Dharun's social profile" />
+\</p>
 
-**Tech:** ESP32 | TDS Sensor | OLED | IoT
+\<p align="center">
+&#x20; \<a href="[https://github.com/DHARUN151](https://github.com/DHARUN151)">GitHub\</a> ·
+&#x20; \<a href="[https://linkedin.com/in/dharunkumars151](https://linkedin.com/in/dharunkumars151)">LinkedIn\</a> ·
+&#x20; \<a href="mailto\:dharunkumars1436\@gmail.com">Email\</a>
+\</p>
 
-### 🎓 Student Result Management System
-Enterprise-style student result management application with role-based authentication and database integration.
-
-**Tech:** Java | Spring Boot | PostgreSQL | Spring Security
-
-### 🐕 PawGuard – Stray Dog Monitoring System
-An IoT-based project designed to identify stray dogs requiring attention and report their location.
-
-**Tech:** ESP32-CAM | GPS | PIR Sensor | Image Classification
-
-### 🚗 Vehicle Service Management System
-A software application for managing vehicle information, service records and customer details.
-
-**Tech:** Java | MySQL
-
----
-
-## 🐾 Code Pet – Growing With My Contributions
-
-*A little companion that grows with every commit.*
-
-<p align="center">
-  <a href="https://gitskins.com/templates/code-pet">
-    <img src="https://img.shields.io/badge/Code%20Pet-Grow%20With%20My%20Commits-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<!-- Add your generated GitSkins Code Pet embed here after creating your pet. -->
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DHARUN151&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHARUN151&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DHARUN151&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://linkedin.com/in/dharunkumars151">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:dharunkumars1436@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/DHARUN151">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Consistency turns small commits into extraordinary achievements."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</p>
+\<p align="center">
+&#x20; \<sub>DHARUN KUMAR S · Engineering ideas into reality · Powered by GitHub\</sub>
+\</p>
