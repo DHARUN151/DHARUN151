@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#10161f"/></linearGradient>
+<radialGradient id="g1" cx="0.1" cy="0" r="0.6"><stop offset="0" stop-color="#2f6fd6" stop-opacity=".45"/><stop offset="1" stop-color="#2f6fd6" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="0.85" cy="0.1" r="0.5"><stop offset="0" stop-color="#2ea043" stop-opacity=".28"/><stop offset="1" stop-color="#2ea043" stop-opacity="0"/></radialGradient>
+<radialGradient id="g3" cx="0.5" cy="1" r="0.6"><stop offset="0" stop-color="#8957e5" stop-opacity=".35"/><stop offset="1" stop-color="#8957e5" stop-opacity="0"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000" flood-opacity=".6"/></filter>
+<g id="cube"><path d="M0 0L30 -15L60 0L30 15Z" fill="currentColor"/><path d="M0 0L30 15L30 50L0 35Z" fill="currentColor" opacity=".5"/><path d="M30 15L60 0L60 35L30 50Z" fill="currentColor" opacity=".72"/></g>
+</defs>
+<rect width="960" height="300" rx="22" fill="url(#bg)"/><rect width="960" height="300" rx="22" fill="url(#g1)"/><rect width="960" height="300" rx="22" fill="url(#g2)"/><rect width="960" height="300" rx="22" fill="url(#g3)"/><rect x="1" y="1" width="958" height="298" rx="21" fill="none" stroke="#30486e" stroke-width="2"/><rect x="28" y="28" width="904" height="244" rx="20" fill="none" stroke="#2b4a7a" stroke-opacity=".7"/>
+<circle cx="120" cy="120" r="58" fill="#161b22" stroke="#4493f8" stroke-width="4" filter="url(#sh)"/>
+<text x="120" y="136" text-anchor="middle" font-size="44" font-weight="800" fill="#e6edf3">DK</text>
+<text x="205" y="82" font-size="16" font-weight="700" letter-spacing="3" fill="#8b98a9">@dharun151</text>
+<text x="203" y="140" font-size="58" font-weight="900" fill="#e6edf3" filter="url(#sh)">DHARUN KUMAR S</text>
+<text x="205" y="172" font-size="18" fill="#8b98a9">Building with Java &amp; the web. Learning in public.</text>
+<g font-size="15" font-weight="700" fill="#e6edf3">
+<rect x="60" y="214" width="110" height="38" rx="19" fill="#161b22" stroke="#3b6bb5"/><text x="115" y="238" text-anchor="middle">Java</text>
+<rect x="184" y="214" width="130" height="38" rx="19" fill="#161b22" stroke="#3b6bb5"/><text x="249" y="238" text-anchor="middle">TypeScript</text>
+<rect x="328" y="214" width="130" height="38" rx="19" fill="#161b22" stroke="#3b6bb5"/><text x="393" y="238" text-anchor="middle">JavaScript</text>
+<rect x="472" y="214" width="90" height="38" rx="19" fill="#161b22" stroke="#3b6bb5"/><text x="517" y="238" text-anchor="middle">CSS</text>
+</g>
+<g transform="translate(700,150)">
+<use href="#cube" x="0" y="40" color="#4493f8"/><use href="#cube" x="60" y="40" color="#8957e5"/>
+<use href="#cube" x="30" y="25" color="#2ea043"/><use href="#cube" x="30" y="-10" color="#e3a03c"/>
+</g>
+<text x="855" y="140" text-anchor="middle" font-size="64" font-weight="900" fill="#4493f8">81</text>
+<text x="855" y="168" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="4" fill="#8b98a9">TOTAL STARS</text>
+<animate attributeName="opacity" from="0" to="1" dur="0.8s" fill="freeze"/>
+</svg>
